@@ -1,9 +1,10 @@
 ## Olá, eu sou a Marcelle 👋
 
 Contadora e estudante de Engenharia de Software. 
+Quero unir contabilidade e tecnologia para automatizar rotinas.
 
 Accountant and Software Engineering student, building automation and applied AI. 🇧🇷
-Quero unir contabilidade e tecnologia para automatizar rotinas.
+
 
 📚 **Estudando:** Python, automação e IA aplicada a negócios
 
