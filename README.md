@@ -6,7 +6,7 @@ Quero unir meus conhecimentos de negócios com tecnologia para automatizar rotin
 Accountant and Software Engineering student, building automation and applied AI. 🇧🇷
 
 
-📚 **Estudando:** Python, automação e IA aplicada a negócios
+📚 **Estudando:** Python, SQL, automação e IA aplicada a negócios
 
 🛠️ **Projeto:** 
 [Agente bancário NINA](https://github.com/marcellepramos/agente-bancario-nina) ,
